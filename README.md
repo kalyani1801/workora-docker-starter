@@ -84,9 +84,11 @@ The requirements file is copied and installed before `app.py`. Therefore, changi
 
 ## Screenshots
 
-Add your own screenshots here:
-1. The app open in the browser through the published port.
-2. `docker ps` showing the running container and port mapping.
+### Docker Build Success
+<img width="1412" height="575" alt="Screenshot 2026-12-29 154401" src="https://github.com/user-attachments/assets/384a2ca1-74e8-4ee2-945c-c158d65afb59" />
+
+### verification
+<img width="1907" height="502" alt="image" src="https://github.com/user-attachments/assets/79ba6ebd-47d9-4197-a1e0-7521b80d3db4" />
 
 ## The checker
 
