@@ -37,9 +37,10 @@ def home():
 def health():
     logger.info("Health check successful")
     return jsonify(
-        status="ok",
-        env=APP_ENV
-    ), 200
+    status="ok",
+    env=APP_ENV,
+    version=APP_VERSION
+), 200
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", "10000"))
