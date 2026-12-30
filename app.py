@@ -1,4 +1,3 @@
-
 import os
 import logging
 from datetime import datetime, timezone
@@ -16,9 +15,7 @@ APP_VERSION = os.environ.get("APP_VERSION", "1.0")
 @app.route("/")
 def home():
     logger.info("Home page visited")
-
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-
     return (
         "<!doctype html><html><head>"
         "<meta name='viewport' content='width=device-width'>"
@@ -37,10 +34,10 @@ def home():
 def health():
     logger.info("Health check successful")
     return jsonify(
-    status="ok",
-    env=APP_ENV,
-    version=APP_VERSION
-), 200
+        status="ok",
+        env=APP_ENV,
+        version=APP_VERSION
+    ), 200
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", "10000"))

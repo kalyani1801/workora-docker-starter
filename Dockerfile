@@ -14,6 +14,6 @@ COPY app.py .
 RUN useradd --create-home appuser
 USER appuser
 
-EXPOSE 8000
+EXPOSE 10000
 
 CMD ["sh", "-c", "exec gunicorn --bind 0.0.0.0:${PORT:-10000} app:app"]
